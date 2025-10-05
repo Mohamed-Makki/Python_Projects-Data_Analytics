@@ -1,0 +1,62 @@
+# Development Requirements for Universal Data Analysis Framework
+# Includes all production requirements plus development tools
+
+# Core requirements (from requirements.txt)
+pandas>=1.5.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+scipy>=1.9.0
+
+# Additional data processing
+openpyxl>=3.0.0
+xlrd>=2.0.0
+plotly>=5.0.0
+
+# Jupyter ecosystem
+jupyter>=1.0.0
+ipykernel>=6.0.0
+ipywidgets>=8.0.0
+nbconvert>=6.0.0
+
+# Advanced EDA tools
+pandas-profiling>=3.0.0
+sweetviz>=2.1.0
+
+# Export capabilities
+fpdf2>=2.5.0
+tabulate>=0.9.0          # For better table formatting
+
+# Performance optimization
+numba>=0.56.0
+
+# Development tools
+pytest>=7.0.0            # Testing framework
+pytest-cov>=4.0.0        # Coverage testing
+black>=22.0.0            # Code formatter
+flake8>=5.0.0            # Code linter
+isort>=5.10.0            # Import sorting
+mypy>=0.991              # Type checking
+
+# Documentation
+sphinx>=5.0.0            # Documentation generator
+sphinx-rtd-theme>=1.0.0  # ReadTheDocs theme
+myst-parser>=0.18.0      # Markdown support for Sphinx
+
+# Version control hooks
+pre-commit>=2.20.0       # Git hooks
+
+# Notebook tools
+nbstripout>=0.6.0        # Strip notebook outputs
+jupytext>=1.14.0         # Notebook version control
+
+# Profiling and debugging
+memory-profiler>=0.60.0  # Memory usage profiling
+line-profiler>=4.0.0     # Line-by-line profiling
+
+# Data validation
+great-expectations>=0.15.0  # Data quality testing
+
+# Machine learning (optional for advanced features)
+scikit-learn>=1.1.0      # ML algorithms
+lightgbm>=3.3.0          # Gradient boosting
