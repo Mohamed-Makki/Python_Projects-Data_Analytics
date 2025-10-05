@@ -193,7 +193,7 @@ Each project follows a structured methodology:
 
 - **LinkedIn**: [Mohamed Makki](https://www.linkedin.com/in/mohamed-makki-ab5a10302/)
 - **Email**: makki0749@gmail.com
-- **Kaggle**: [Mohamed Makki](https://github.com/Mohamed-Makki)
+- **Kaggle**: [Mohamed Makki](https://www.kaggle.com/mohamedmakkiabdelaal)
 
 ---
 
